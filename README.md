@@ -14,15 +14,15 @@ x install HolyClaude
 
 ## Code insight
 
-Total: **107,141** lines of code across **168** files in the top 5 languages.
+Total: **124,283** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 76,384 | 0 | 0 | 21 |
-| JavaScript | 22,060 | 15 | 1,623 | 107 |
-| Sh | 5,582 | 110 | 568 | 31 |
-| Python | 1,558 | 8 | 239 | 7 |
-| Dockerfile | 826 | 67 | 61 | 2 |
+| Json | 91,226 | 0 | 0 | 24 |
+| JavaScript | 23,899 | 35 | 1,660 | 131 |
+| Sh | 5,792 | 133 | 582 | 37 |
+| Python | 1,956 | 10 | 292 | 10 |
+| Dockerfile | 706 | 58 | 56 | 2 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **107,141** lines of code across **168** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.7.0` (2026-11-16)
-- **Last commit**: 2026-11-18
+- **Latest**: `v1.7.1` (2026-12-02)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 2,686 · **Forks**: 278 · **Open issues**: 51 · **Contributors**: 2
+- **Stars**: 2,687 · **Forks**: 278 · **Open issues**: 51 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 5 · **Open PRs**: 4 · **Closed issues**: 50 · **Open issues**: 1 · **Commits**: 71
+- **Releases**: 61 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 50 · **Open issues**: 1 · **Commits**: 73
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 2 | 3 | 0 | 0 | 8 |
-| last60d | 2026-10-02 | 7 | 2 | 4 | 0 | 0 | 12 |
-| 90d | 2026-09-02 | 13 | 2 | 4 | 1 | 1 | 18 |
-| last180d | 2026-06-04 | 42 | 4 | 4 | 13 | 1 | 51 |
-| 360d | 2025-12-06 | 60 | 5 | 4 | 50 | 1 | 70 |
-| last720d | 2024-12-11 | 60 | 5 | 4 | 50 | 1 | 71 |
+| 30d | 2026-11-02 | 3 | 2 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-03 | 7 | 2 | 1 | 0 | 0 | 14 |
+| 90d | 2026-09-03 | 12 | 2 | 1 | 1 | 1 | 20 |
+| last180d | 2026-06-05 | 43 | 4 | 1 | 13 | 1 | 53 |
+| 360d | 2025-12-07 | 61 | 5 | 1 | 50 | 1 | 72 |
+| last720d | 2024-12-12 | 61 | 5 | 1 | 50 | 1 | 73 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for HolyClaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:26:05Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:35:29Z._
