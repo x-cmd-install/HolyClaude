@@ -14,11 +14,11 @@ x install HolyClaude
 
 ## Code insight
 
-Total: **124,283** lines of code across **204** files in the top 5 languages.
+Total: **124,291** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 91,226 | 0 | 0 | 24 |
+| Json | 91,234 | 0 | 0 | 24 |
 | JavaScript | 23,899 | 35 | 1,660 | 131 |
 | Sh | 5,792 | 133 | 582 | 37 |
 | Python | 1,956 | 10 | 292 | 10 |
@@ -33,7 +33,7 @@ Total: **124,283** lines of code across **204** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.7.1` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **124,283** lines of code across **204** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 2 · **Commits**: 73
+- **Releases**: 61 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 2 · **Commits**: 74
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 2 | 0 | 0 | 1 | 10 |
-| last60d | 2026-10-11 | 5 | 2 | 1 | 0 | 1 | 13 |
-| 90d | 2026-09-11 | 12 | 2 | 1 | 0 | 1 | 19 |
-| last180d | 2026-06-13 | 43 | 4 | 1 | 11 | 2 | 46 |
-| 360d | 2025-12-15 | 61 | 5 | 1 | 49 | 2 | 72 |
-| last720d | 2024-12-20 | 61 | 5 | 1 | 49 | 2 | 73 |
+| 30d | 2026-11-11 | 2 | 2 | 0 | 0 | 1 | 11 |
+| last60d | 2026-10-12 | 5 | 2 | 1 | 0 | 1 | 14 |
+| 90d | 2026-09-12 | 11 | 2 | 1 | 0 | 1 | 20 |
+| last180d | 2026-06-14 | 42 | 4 | 1 | 11 | 2 | 47 |
+| 360d | 2025-12-16 | 61 | 5 | 1 | 49 | 2 | 73 |
+| last720d | 2024-12-21 | 61 | 5 | 1 | 49 | 2 | 74 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for HolyClaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:29:16Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:28:20Z._
