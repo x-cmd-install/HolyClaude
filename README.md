@@ -37,7 +37,7 @@ Total: **124,291** lines of code across **204** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,689 · **Forks**: 280 · **Open issues**: 51 · **Contributors**: 2
+- **Stars**: 2,690 · **Forks**: 280 · **Open issues**: 51 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **124,291** lines of code across **204** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 2 | 0 | 0 | 1 | 11 |
-| last60d | 2026-10-12 | 5 | 2 | 1 | 0 | 1 | 14 |
-| 90d | 2026-09-12 | 11 | 2 | 1 | 0 | 1 | 20 |
-| last180d | 2026-06-14 | 42 | 4 | 1 | 11 | 2 | 47 |
-| 360d | 2025-12-16 | 61 | 5 | 1 | 49 | 2 | 73 |
-| last720d | 2024-12-21 | 61 | 5 | 1 | 49 | 2 | 74 |
+| 30d | 2026-11-12 | 2 | 2 | 0 | 0 | 1 | 11 |
+| last60d | 2026-10-13 | 5 | 2 | 1 | 0 | 1 | 14 |
+| 90d | 2026-09-13 | 11 | 2 | 1 | 0 | 1 | 20 |
+| last180d | 2026-06-15 | 41 | 4 | 1 | 11 | 2 | 47 |
+| 360d | 2025-12-17 | 61 | 5 | 1 | 49 | 2 | 73 |
+| last720d | 2024-12-22 | 61 | 5 | 1 | 49 | 2 | 74 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for HolyClaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:28:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:47:49Z._
