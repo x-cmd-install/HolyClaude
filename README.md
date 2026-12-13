@@ -41,18 +41,18 @@ Total: **124,291** lines of code across **204** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 2 · **Commits**: 74
+- **Releases**: 61 · **Merged PRs**: 5 · **Open PRs**: 4 · **Closed issues**: 49 · **Open issues**: 2 · **Commits**: 74
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 2 | 0 | 0 | 1 | 11 |
-| last60d | 2026-10-13 | 5 | 2 | 1 | 0 | 1 | 14 |
-| 90d | 2026-09-13 | 11 | 2 | 1 | 0 | 1 | 20 |
-| last180d | 2026-06-15 | 41 | 4 | 1 | 11 | 2 | 47 |
-| 360d | 2025-12-17 | 61 | 5 | 1 | 49 | 2 | 73 |
-| last720d | 2024-12-22 | 61 | 5 | 1 | 49 | 2 | 74 |
+| 30d | 2026-11-13 | 2 | 2 | 3 | 0 | 1 | 3 |
+| last60d | 2026-10-14 | 5 | 2 | 4 | 0 | 1 | 13 |
+| 90d | 2026-09-14 | 11 | 2 | 4 | 0 | 1 | 18 |
+| last180d | 2026-06-16 | 36 | 4 | 4 | 11 | 2 | 41 |
+| 360d | 2025-12-18 | 61 | 5 | 4 | 49 | 2 | 73 |
+| last720d | 2024-12-23 | 61 | 5 | 4 | 49 | 2 | 74 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for HolyClaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:47:49Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:14:02Z._
