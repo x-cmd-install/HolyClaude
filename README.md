@@ -47,12 +47,12 @@ Total: **124,291** lines of code across **204** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 1 | 3 | 0 | 1 | 3 |
-| last60d | 2026-10-16 | 4 | 2 | 4 | 0 | 1 | 13 |
-| 90d | 2026-09-16 | 10 | 2 | 4 | 0 | 1 | 18 |
-| last180d | 2026-06-18 | 35 | 3 | 4 | 10 | 2 | 41 |
-| 360d | 2025-12-20 | 61 | 5 | 4 | 49 | 2 | 73 |
-| last720d | 2024-12-25 | 61 | 5 | 4 | 49 | 2 | 74 |
+| 30d | 2026-11-16 | 2 | 0 | 3 | 0 | 1 | 3 |
+| last60d | 2026-10-17 | 4 | 2 | 4 | 0 | 1 | 13 |
+| 90d | 2026-09-17 | 10 | 2 | 4 | 0 | 1 | 18 |
+| last180d | 2026-06-19 | 32 | 3 | 4 | 10 | 2 | 41 |
+| 360d | 2025-12-21 | 61 | 5 | 4 | 49 | 2 | 73 |
+| last720d | 2024-12-26 | 61 | 5 | 4 | 49 | 2 | 74 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for HolyClaude lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:01:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:30:35Z._
