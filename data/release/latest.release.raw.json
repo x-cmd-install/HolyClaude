@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/CoderLuii/HolyClaude/releases/465897919",
-  "assets_url": "https://api.github.com/repos/CoderLuii/HolyClaude/releases/465897919/assets",
-  "upload_url": "https://uploads.github.com/repos/CoderLuii/HolyClaude/releases/465897919/assets{?name,label}",
-  "html_url": "https://github.com/CoderLuii/HolyClaude/releases/tag/v1.7.1",
-  "id": 465897919,
+  "url": "https://api.github.com/repos/CoderLuii/HolyClaude/releases/505728132",
+  "assets_url": "https://api.github.com/repos/CoderLuii/HolyClaude/releases/505728132/assets",
+  "upload_url": "https://uploads.github.com/repos/CoderLuii/HolyClaude/releases/505728132/assets{?name,label}",
+  "html_url": "https://github.com/CoderLuii/HolyClaude/releases/tag/v1.7.2",
+  "id": 505728132,
   "author": {
     "login": "CoderLuii",
     "id": 203967356,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORtT6M84bxQm_",
-  "tag_name": "v1.7.1",
-  "target_commitish": "194ca7597ae8feb0d794b55a170d8f3ac238a99d",
-  "name": "v1.7.1",
+  "node_id": "RE_kwDORtT6M84eJMyE",
+  "tag_name": "v1.7.2",
+  "target_commitish": "master",
+  "name": "v1.7.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-02T04:49:51Z",
-  "updated_at": "2026-12-02T06:25:13Z",
-  "published_at": "2026-12-02T06:25:13Z",
+  "created_at": "2026-12-31T18:12:03Z",
+  "updated_at": "2026-12-31T18:53:43Z",
+  "published_at": "2026-12-31T18:53:43Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/CoderLuii/HolyClaude/tarball/v1.7.1",
-  "zipball_url": "https://api.github.com/repos/CoderLuii/HolyClaude/zipball/v1.7.1",
-  "body": "## 12/02/2026\n\n### Changed\n\n- Updated CloudCLI to 1.37.11 with HolyClaude account controls, session revocation, proxy support, plugins and notification hooks.\n- Updated Node to 26.14.0, Python to 3.15.2, the Go builder to 1.27.4, and the bundled AI, deployment, developer and document tools. PyMuPDF 2.2 uses ONNX Runtime 1.32.0 built from its verified, unmodified release source.\n- Updated Pi Coding Agent to 1.7.0. Azure profiles use the new `azure` provider ID. The [migration helper](https://github.com/CoderLuii/HolyClaude/blob/v1.7.1/docs/pi-profile-migration.md) copies supported profiles into a new directory; custom extensions need separate review.\n- Made FFmpeg 9.1 the Full-image default. The legacy commands remain under `/usr/bin` for removed filters, old native DNN models and older drivers. The new NVIDIA codec headers require Linux driver 610.0 or newer. See [dependency updates](https://github.com/CoderLuii/HolyClaude/blob/v1.7.1/docs/official-dependency-updates.md) for command and model changes.\n- Updated Chromium, matched the Node and Python Playwright drivers, and refreshed the optional Docker CLI and Compose packages.\n\n### Fixed\n\n- Release timing reports handle skipped matrix placeholders without hiding failed or cancelled jobs.\n\n### Security\n\n- Refreshed official source and package input bindings. Removed obsolete dependency overlays where official releases now provide the required versions.\n- Accepted upstream vulnerability findings remain visible and unresolved. Retained legacy artifacts stay identified separately.\n"
+  "tarball_url": "https://api.github.com/repos/CoderLuii/HolyClaude/tarball/v1.7.2",
+  "zipball_url": "https://api.github.com/repos/CoderLuii/HolyClaude/zipball/v1.7.2",
+  "body": "## 12/31/2026\n\n### Changed\n\n- Updated CloudCLI to 1.37.13 with the HolyClaude account controls, session revocation, proxy support, plugins and notification hooks preserved.\n- Updated Node to 26.15.1, Python to 3.15.3, the Go builder to 1.27.5, and Claude Code to 2.1.358. Claude Code 2.1.358 supports the Claude Opus 5.6 and Claude Sonnet 5.6 models.\n- Updated the source and release workflow scanners to Syft 1.58.0 and Grype 0.124.0 for the current Grype database schema.\n\n### Security\n\n- Refreshed official source and package input bindings. Accepted upstream vulnerability findings remain visible and unresolved. Retained legacy artifacts stay identified separately.\n"
 }
