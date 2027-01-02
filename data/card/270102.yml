@@ -1,0 +1,138 @@
+about:
+  description: "AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools"
+  license: MIT
+  homepage: https://holyclaude.coderluii.dev
+  head: f2f7d97
+  archived: false
+  latestVersion: "v1.7.2"
+  latestRelease: "v1.7.2"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:55:40Z
+timeline:
+  created: 2026-03-22
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 2707
+  watcher: 14
+  fork: 282
+  release: 62
+  contributor: 2
+  pullRequest: 54
+  issue: 52
+language:
+  JavaScript: 1239219
+  Shell: 259231
+  Python: 90663
+  Dockerfile: 54314
+totalBytes: 1643427
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 2
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 13
+  last90d:
+    since: 2026-10-04
+    release: 8
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 17
+  last180d:
+    since: 2026-07-06
+    release: 29
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 11
+    openIssue: 0
+    commit: 37
+  last360d:
+    since: 2026-01-07
+    release: 62
+    mergedPR: 5
+    openPR: 0
+    closedIssue: 52
+    openIssue: 0
+    commit: 74
+  last720d:
+    since: 2025-01-12
+    release: 62
+    mergedPR: 5
+    openPR: 0
+    closedIssue: 52
+    openIssue: 0
+    commit: 75
+total:
+  release: 62
+  mergedPR: 5
+  openPR: 0
+  closedIssue: 52
+  openIssue: 0
+  commit: 75
+---
+path: /home/runner/.x-repo/github.com/CoderLuii/HolyClaude
+collectedAt: 2027-01-02T05:55:43Z
+loc:
+  Json:
+    code: 105115
+    comments: 0
+    blanks: 0
+    files: 27
+  JavaScript:
+    code: 23902
+    comments: 36
+    blanks: 1660
+    files: 131
+  Sh:
+    code: 5792
+    comments: 133
+    blanks: 582
+    files: 37
+  Python:
+    code: 1956
+    comments: 10
+    blanks: 292
+    files: 10
+  Dockerfile:
+    code: 706
+    comments: 58
+    blanks: 56
+    files: 2
+  Yaml:
+    code: 704
+    comments: 89
+    blanks: 24
+    files: 5
+  Markdown:
+    code: 0
+    comments: 10608
+    blanks: 4503
+    files: 27
+  Text:
+    code: 0
+    comments: 9
+    blanks: 0
+    files: 2
+total:
+  code: 139643
+  comments: 12060
+  blanks: 7245
+  files: 241
+---
+
+---
